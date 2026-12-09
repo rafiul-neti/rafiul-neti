@@ -25,29 +25,29 @@ I build the server side of web products — REST APIs, database schemas, authent
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,ts,js,prisma&theme=dark">
-    <img alt="Backend: Node.js, Express, TypeScript, JavaScript, Prisma" src="https://skillicons.dev/icons?i=nodejs,express,ts,js,prisma&theme=light" height="40">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-backend-dark.svg">
+    <img alt="Backend: Node.js, Express, TypeScript, JavaScript, Prisma" src="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-backend-light.svg" height="40">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark">
-    <img alt="Database: PostgreSQL, MongoDB, Redis" src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=light" height="40">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-database-dark.svg">
+    <img alt="Database: PostgreSQL, MongoDB, Redis" src="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-database-light.svg" height="40">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vercel&theme=dark">
-    <img alt="DevOps: Git, GitHub, Vercel" src="https://skillicons.dev/icons?i=git,github,vercel&theme=light" height="40">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-devops-dark.svg">
+    <img alt="DevOps: Git, GitHub, Vercel" src="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-devops-light.svg" height="40">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark">
-    <img alt="Frontend: React, Next.js, Redux, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=light" height="40">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-frontend-dark.svg">
+    <img alt="Frontend: React, Next.js, Redux, Tailwind CSS" src="https://raw.githubusercontent.com/rafiul-neti/rafiul-neti/main/assets/tech-frontend-light.svg" height="40">
   </picture>
 </p>
 
